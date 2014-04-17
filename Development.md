@@ -1,4 +1,4 @@
-# Toolbox
+# Tools
 ## Mailcatcher
 
 for delivering emails
